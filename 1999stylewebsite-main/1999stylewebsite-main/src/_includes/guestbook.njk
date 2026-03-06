@@ -1,0 +1,21 @@
+{% extends "layout-shell.njk" %}
+{% block content %}
+      <main class="flow guestbook">
+  <div>{{ content | safe }}</div>
+<div>
+  <div class="likes">
+  <picture>
+    <source srcset="{{ global.baseUrl }}/img/likes-anim.webp" type="image/webp" media="(prefers-reduced-motion: no-preference)">
+    <img src="{{ global.baseUrl }}/img/likes-static.png" alt="Likes"/> 
+    </picture>
+    <p id="mentions-likes"></p>
+    <div id="mentions-likes-avatars"></div>
+    </div>
+</div>
+<div class="mentions-list-wrapper">
+  <p id="mentions-placeholder">Loading...</p>
+  <ol id="mentions-list" class="webmentions hidden"></ol>
+  </div>
+  <script type="text/javascript" src="{{ global.baseUrl }}/mentions.js"></script>
+  </main>
+{% endblock %}

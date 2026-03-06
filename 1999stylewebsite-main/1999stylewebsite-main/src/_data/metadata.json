@@ -1,0 +1,11 @@
+{
+  "title": "Sophie's 1999-style homepage",
+  "url": "https://sophieswebsite1999.neocities.org",
+  "domain": "sophieswebsite1999.neocities.org",
+  "description": "A demo of how we might build old-school websites in a modern way",
+  "author": {
+    "name": "Sophie Koonin",
+    "email": "sophie@localghost.dev",
+    "twitter_handle": "@type__error"
+  }
+}
